@@ -2,10 +2,6 @@ name: Download shelter data
 
 on:
   workflow_dispatch:   # run by hand; this data no longer changes
-  push:
-    paths:
-      - "src/fetch_data.py"
-      - ".github/workflows/download-data.yml"
 
 permissions:
   contents: write      # lets the job save the files

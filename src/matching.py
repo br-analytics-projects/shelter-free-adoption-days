@@ -73,11 +73,13 @@ def in_care(cats, day):
                       wait_group=np.digitize(out.wait, WAIT_EDGES)).reset_index(drop=True)
 
 
-def pair(treated, pool, exact=("age_group", "wait_group", "arrival")):
+def pair(treated, pool, exact=("age_group", "wait_group", "arrival"), once_per="cat"):
     """Pair one to one, closest on days waiting and then on age. Returns row positions.
 
-    The same cat can be in care on several comparison days. It is one candidate, on whichever
-    of those days is closest, so it is never used twice. An event cat is never its own match.
+    The same cat can be in care on several comparison days.
+    once_per="cat": it is one candidate, on whichever of those days is closest (the original rule).
+    once_per="day": it is a separate candidate on each day (the corrected rule, see PLAN.md).
+    An event cat is never its own match.
     """
     if treated.empty or pool.empty:
         return np.array([], int), np.array([], int)
@@ -89,7 +91,7 @@ def pair(treated, pool, exact=("age_group", "wait_group", "arrival")):
         allowed &= treated[column].to_numpy()[:, None] == pool[column].to_numpy()[None, :]
     distance = np.where(allowed, distance, NO_MATCH)
 
-    cat, _ = pd.factorize(pool.animal_id)
+    cat = pd.factorize(pool.animal_id)[0] if once_per == "cat" else np.arange(len(pool))
     order = np.argsort(cat, kind="stable")
     starts = np.r_[0, np.flatnonzero(np.diff(cat[order])) + 1]
     best = np.minimum.reduceat(distance[:, order], starts, axis=1)
@@ -102,14 +104,25 @@ def pair(treated, pool, exact=("age_group", "wait_group", "arrival")):
     return rows, np.array(picked, int)
 
 
-def match_event(cats, start, events, only_before=False, exact=("age_group", "wait_group", "arrival")):
-    """Return (event cats, matched pairs) for one event start date."""
+def similar_days(cats, start, days, within=0.30):
+    """Comparison days when the shelter held within 30% as many cats as on the event morning."""
+    def count(day):
+        d = pd.Timestamp(day)
+        return ((cats.intake_date < d) & (cats.outcome_date >= d)).sum()
+    target = count(start)
+    return [d for d in days if abs(count(d) / target - 1) <= within]
+
+
+def match_event(cats, start, events, days=None, only_before=False,
+                exact=("age_group", "wait_group", "arrival"), once_per="cat"):
+    """Return (event cats, matched pairs, comparison days used) for one event start date."""
     treated = in_care(cats, start)
-    days = comparison_days(start, events, only_before)
+    if days is None:
+        days = comparison_days(start, events, only_before)
     if not days:
         return treated, None, days
     pool = pd.concat([in_care(cats, d) for d in days], ignore_index=True)
-    t, c = pair(treated, pool, exact)
+    t, c = pair(treated, pool, exact, once_per)
     pairs = treated.iloc[t].reset_index(drop=True).join(
         pool.iloc[c].reset_index(drop=True), lsuffix="_event", rsuffix="_normal")
     return treated, pairs, days

@@ -1,0 +1,26 @@
+name: Refresh live shelter data
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "src/fetch_live.py"
+      - ".github/workflows/refresh-live.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python src/fetch_live.py live_raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-raw
+          path: live_raw
+          retention-days: 7
