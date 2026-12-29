@@ -45,6 +45,8 @@ Comparison group: cats in care on the morning of a normal day.
 
 - Same weekday as the event start, 5 to 10 weeks before or after it.
 - A day is skipped if another known waiver or unexplained spike falls in the 30 days after it.
+- This leaves 6 to 12 comparison days per event. National Adopt a Shelter Pet Day 2022 and April Pooches Day
+  2023 only have days before the event, and Clear the Shelters 2022 only has days after it.
 
 Each event cat is paired with one comparison cat:
 
@@ -68,7 +70,8 @@ Rules:
 3. Placebo: run the same steps on ordinary days at least 30 days from any event. The real effect has to
    fall outside what ordinary days produce.
 4. Repeat with the three events whose dates are inferred.
-5. Repeat with looser matching, and with comparison days only from before the event.
+5. Repeat with looser matching, and with comparison days only from before the event
+   (Clear the Shelters 2022 has none, so it drops out of that test).
 
 ## Events
 
