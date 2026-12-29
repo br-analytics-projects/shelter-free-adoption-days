@@ -184,3 +184,7 @@ That makes 13 main events, 5 for the repeat test and 16 blocked periods.
   30 days after they start (this leaves out Discover Love 2017 and KittyPalooza 2019).
 
 There may still be waivers this search missed. The shelter's own list would settle it.
+
+**Result with the complete list.** The 30-day difference is +4.5 points, just outside the ordinary range of -5.5 to +4.2.
+With the first list it was +4.8, just inside a range of -6.2 to +5.4. The difference barely moved. The range got narrower
+because there are more events. Ten of 19 repeat tests put it back inside, so it is described as a close call.
