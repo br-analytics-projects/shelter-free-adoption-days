@@ -1,22 +1,35 @@
 event,start_date,end_date,species,date_status,use,why,source
 KittyPalooza 2014,2014-07-12,2014-07-13,cat,confirmed,main,,https://communityimpact.com/news/2014/07/08/kittens-and-cats-up-for-free-adoption-2
 KittyPalooza 2015,2015-07-18,2015-07-19,cat,confirmed,main,,https://www.austinchronicle.com/news/public-notice-dog-week-of-summer-11764451/
+KittyPalooza 2016,2016-07-09,2016-07-10,cat,confirmed,main,,https://austinmonitor.com/stories/author/kayleigh-hughes/
 Discover Love weekend,2017-02-11,2017-02-12,both,confirmed,main,,https://spectrumlocalnews.com/tx/austin/news/2017/02/10/free-pet-adoption--bring-home-a-furry-friend-in-austin-as-part-of--discover-love--national-event
 KittyPalooza 2017,2017-07-01,2017-07-02,both,confirmed,main,,https://www.austinmonitor.com/stories/whispers/kittypalooza-celebrates-10th-life
 Clear the Shelters 2018,2018-08-18,2018-08-18,both,confirmed,main,,https://fox7austin.com/video/485533
+Overcrowding weekend 2018,2018-10-05,2018-10-07,both,confirmed,main,,https://www.kvue.com/article/news/local/austin-animal-shelters-to-waive-adoption-fees-for-the-weekend/269-601298854
+Black FURiday 2018,2018-11-23,2018-11-25,both,confirmed,main,,https://www.kvue.com/article/life/pets/the-austin-animal-center-and-austin-pets-alive-are-waiving-adoption-fees-nov-23-25/269-616056272
+KittyPalooza 2019,2019-06-22,2019-06-22,cat,confirmed,main,,https://www.austinmonthly.com/events/kittypalooza/
 Space emergency weekend,2019-06-28,2019-06-30,both,confirmed,main,,https://communityimpact.com/austin/central-austin/city-county/2019/06/28/austin-animal-center-at-critical-capacity-city-dubs-it-a-space-emergency
+Black FURiday 2019,2019-11-29,2019-12-01,both,confirmed,main,,https://www.fox7austin.com/news/black-furday-austin-animal-center-waiving-adoption-fees
 National Adopt a Shelter Pet Day 2022,2022-04-30,2022-04-30,both,confirmed,main,,https://austintexas.gov/node/71384
-Clear the Shelters 2022,2022-08-27,2022-08-27,both,confirmed,main,,https://austintexas.gov/node/72771
 April Pooches Day 2023,2023-04-01,2023-04-01,both,confirmed,main,,https://austintexas.gov/node/89143
 Seis de Mayo 2018,2018-05-06,2018-05-06,both,inferred,sensitivity,Article dated May 5 2018 says Sunday and does not name the species,https://www.fox7austin.com/news/no-fee-adoption-event-with-austin-animal-center-on-sunday
+KittyPalooza 2018,2018-06-23,2018-06-23,both,inferred,sensitivity,News reports say one day; the city report says fees were waived June 21 to 25,https://services.austintexas.gov/edims/document.cfm?id=301744
 Clear the Shelters 2019,2019-08-17,2019-08-17,both,inferred,sensitivity,City confirms a 2019 event; date is the national event date,https://austintexas.gov/node/72771
+Clear the Shelters 2022,2022-08-27,2022-08-27,both,inferred,sensitivity,"Announced for one day, but city and news reports say fees were still waived in September 2022",https://www.kxan.com/clear-the-shelters/austin-animal-center-waiving-adoption-fees-saturday-in-effort-to-adopt-out-100-dogs/
 Texas holiday mega adoption 2022,2022-12-17,2022-12-18,both,inferred,sensitivity,Page gives the dates without a year,https://austintexas.gov/node/87513
+Fee waiver October 2014,2014-10-07,2014-10-12,both,start unknown,block,Announced October 9 or 10 after a rush of intakes on October 7; exact start not stated,https://www.austinmonitor.com/stories/whispers/animal-shelter-waives-adoption-fees/
+Holiday specials 2014,2014-12-01,2015-01-04,both,start unknown,block,"Reduced fees, waived for pets 7 or older; exact start not stated",https://www.statesman.com/story/news/2016/09/26/austin-animal-center-looking-for-help-moving-out-of-town-lake-animal-center/9885521007/
+Ugly sweater weekend 2015,2015-12-12,2015-12-13,both,confirmed,block,Waived only for adopters wearing a holiday sweater,https://austinmonitor.com/stories/2015/12/27787/
+Older cat waiver June 2016,2016-06-20,2016-06-20,both,confirmed,block,Covered only cats older than 6 months,https://www.kxan.com/news/adopt-a-furry-friend-for-free-at-austin-animal-center/
 Cat fee waiver 2016,2016-06-27,2016-07-04,cat,start unknown,block,Reported June 27; exact start not stated,https://www.kxan.com/news/fees-waived-for-cat-kitten-adoptions-at-austin-animal-center/
+Adult pet waiver 2017,2017-02-15,2017-03-17,both,end unknown,block,"Covered only pets older than 1 year; no end stated, so blocked for 30 days",https://www.statesman.com/story/news/2017/02/16/austin-animal-center-waives-adoption-fees-to-help-with-over-capacity/10391228007/
 Cat fee waiver June 2017,2017-06-16,2017-06-19,cat,start unknown,block,Reported June 16; exact start not stated,https://www.fox7austin.com/news/free-cats-and-kittens-at-austin-animal-center
+Unexplained spike 2017,2017-08-19,2017-08-19,both,not confirmed,block,Austin Humane Society waived fees that day; not confirmed for the city shelter,https://www.kxan.com/news/austin-humane-society-hopes-to-adopt-out-100-plus-pets/
+Fee waiver June 2018,2018-06-01,2018-06-04,both,confirmed,block,Four days long,https://services.austintexas.gov/edims/document.cfm?id=301744
+July 2018 weekends,2018-07-01,2018-07-29,both,confirmed,block,Fees waived every weekend in July,https://services.austintexas.gov/edims/document.cfm?id=303434
+Adopt Love 2020,2020-02-13,2020-02-16,both,confirmed,block,Four days long,https://www.kvue.com/article/life/pets/austin-pet-adoptions-valentines-day-weekend/269-efe86602-8160-4a0a-a03f-1e4abf2b2e4c
+Space crisis 2021,2021-06-04,2021-07-28,both,end unknown,block,"Still waived June 28; no end stated, so blocked for 30 days after that",https://www.kut.org/austin/2021-06-28/the-austin-animal-center-has-a-capacity-crisis-it-says-its-kennels-are-completely-full
 Waived until further notice 2022,2022-06-22,2022-08-26,both,end unknown,block,End date set to the day before the next announced event,https://www.fox7austin.com/news/austin-animal-center-waiving-all-adoption-fees
+Fee waiver fall 2022,2022-09-12,2022-10-26,both,end unknown,block,"Still waived September 26; no end stated, so blocked for 30 days after that",https://www.kxan.com/news/local/austin/local-rescue-groups-take-in-dogs-from-overcrowded-austin-animal-center/
 300 Homes 2023,2023-05-27,2023-06-04,both,confirmed,block,Nine days long and runs into the open-ended June 2023 waiver,https://www.austinmonitor.com/stories/whispers/if-youre-interested-in-adopting-a-dog-or-a-cat-the-ongoing-300-homes-adoption-promotion-is-the-time-to-do-it/
 Waived indefinitely 2023,2023-06-01,2025-05-05,both,start approximate,block,City said in May 2024 that fees had been waived since June 2023,https://www.austintexas.gov/node/94604
-Unexplained spike 2016,2016-07-09,2016-07-09,cat,not confirmed,block,Spike seen in the data; no announcement found,
-Unexplained spike 2017,2017-08-19,2017-08-19,both,not confirmed,block,National Clear the Shelters date; Austin not confirmed,https://www.aspca.org/node/59491
-Unexplained spike 2018,2018-06-23,2018-06-23,cat,not confirmed,block,Spike seen in the data; no announcement found,
-Unexplained spike 2019,2019-06-22,2019-06-22,cat,not confirmed,block,Spike seen in the data; no announcement found,

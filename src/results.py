@@ -4,7 +4,7 @@ Every step runs under two versions of one matching rule (see the December 29 not
   corrected  a cat in care on several comparison days is a candidate on each of them
   original   each comparison cat is used once per event, which favors cats adopted quickly
 
-Run: python src/results.py      (needs data/shelter.duckdb from src/build_stays.py, takes about 5 minutes)
+Run: python src/results.py      (needs data/shelter.duckdb from src/build_stays.py, takes about 10 minutes)
 Writes one CSV per table to results/.
 """
 
@@ -100,13 +100,25 @@ def placebo_dates(events, weekday):
         day += timedelta(days=1)
 
 
+def shape(event_row):
+    """What an ordinary day must share with an event: weekday, length and number of comparison days."""
+    return event_row.start.weekday(), event_row.length, min(event_row.comparison_days, MIN_DAYS)
+
+
 def run_placebo(cats, events, main, once_per):
-    """Every ordinary day, once for each event weekday and length."""
-    rows = []
-    for weekday, length in sorted({(r.start.weekday(), r.length) for r in main.itertuples()}):
+    """Every ordinary day, once for each event shape.
+
+    A few events have fewer than 6 usable comparison days, which makes their result noisier.
+    Their ordinary days get the same small number, picked at random, so the test is fair.
+    """
+    rng, rows = np.random.default_rng(SEED), []
+    for weekday, length, days_used in sorted({shape(r) for r in main.itertuples()}):
         for day, comps in placebo_dates(events, weekday):
+            if days_used < MIN_DAYS:
+                comps = sorted(rng.choice(np.array(comps, dtype=object), days_used, replace=False))
             row, _ = run_day(cats, day, length, events, days=comps, once_per=once_per)
-            rows.append({"weekday": weekday, "length": length, **row})
+            if row:
+                rows.append({"weekday": weekday, "length": length, "days_used": days_used, **row})
     return pd.DataFrame(rows)
 
 
@@ -115,7 +127,9 @@ def draw_placebo(main, placebo, draws=DRAWS, seed=SEED):
     rng = np.random.default_rng(seed)
     total = np.zeros((draws, len(GAPS)))
     for r in main.itertuples():
-        same = placebo[(placebo.weekday == r.start.weekday()) & (placebo.length == r.length)][GAPS].to_numpy()
+        weekday, length, days_used = shape(r)
+        same = placebo[(placebo.weekday == weekday) & (placebo.length == length)
+                       & (placebo.days_used == days_used)][GAPS].to_numpy()
         total += r.pairs * same[rng.integers(len(same), size=draws)]
     return pd.DataFrame(total / main.pairs.sum(), columns=GAPS)
 
@@ -152,7 +166,7 @@ def repeat_tests(cats, events, main, placebo, once_per):
     when = pd.to_datetime(placebo.start)
     versions = [("Main result", "plan", main, placebo)]
     for name, options in {
-        "Add the 3 events with uncertain dates": {"uses": ("main", "sensitivity")},
+        "Add the 5 events with uncertain dates": {"uses": ("main", "sensitivity")},
         "Looser matching": {"exact": ("age_group", "wait_group")},
         "Comparison days from before the event only": {"only_before": True},
         "Comparison days within 30% of the event's cat count": {"similar_crowding": True},
@@ -160,6 +174,13 @@ def repeat_tests(cats, events, main, placebo, once_per):
         rows, _ = run_events(cats, events, once_per=once_per, **options)
         versions.append((name, "plan", rows, None))
     versions.append(("Allow for crowding", "plan", *allow_for_crowding(main, placebo)))
+    # Decided with the complete event list, before running it.
+    followed = {e.name for e in events if any(o.start > e.end and (o.start - e.start).days <= m.FOLLOW_UP
+                                              for o in events)}
+    versions += [
+        ("Only events with at least 6 comparison days", "plan", main[main.comparison_days >= MIN_DAYS], placebo),
+        ("Only events with no other waiver in the next 30 days", "plan", main[~main.event.isin(followed)], placebo),
+    ]
     # Not in the plan. Added after seeing the results, to try to break them.
     versions += [
         ("Ordinary days from April to September only", "added later", main, placebo[when.dt.month.between(4, 9)]),
@@ -184,7 +205,7 @@ def repeat_tests(cats, events, main, placebo, once_per):
 def adoption_curve(pairs, last_day=30):
     """Share adopted by each day after the start, for both groups, by event and combined."""
     rows = []
-    for name, p in [("All 9 events", pairs), *pairs.groupby("event", sort=False)]:
+    for name, p in [(f"All {pairs.event.nunique()} events", pairs), *pairs.groupby("event", sort=False)]:
         for side in ("event", "normal"):
             days = (p[f"outcome_date_{side}"] - p[f"day_{side}"]).dt.days.where(p[f"adopted_{side}"].astype(bool))
             rows += [{"event": name, "group": f"{side} day", "day": d, "pairs": len(p),

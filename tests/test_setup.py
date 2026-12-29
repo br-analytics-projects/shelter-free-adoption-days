@@ -13,7 +13,7 @@ EVENTS = list(csv.DictReader(open(ROOT / "data" / "events.csv", encoding="utf-8"
 
 
 def test_events_follow_the_rule_in_the_plan():
-    assert [sum(e["use"] == u for e in EVENTS) for u in ("main", "sensitivity", "block")] == [9, 3, 9]
+    assert [sum(e["use"] == u for e in EVENTS) for u in ("main", "sensitivity", "block")] == [13, 5, 16]
     for e in EVENTS:
         start, end = date.fromisoformat(e["start_date"]), date.fromisoformat(e["end_date"])
         assert start <= end
