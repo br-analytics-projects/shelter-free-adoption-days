@@ -22,7 +22,8 @@ def clean(ax):
 
 def curve():
     c = pd.read_csv(ROOT / "results" / "adoption_curve.csv")
-    c = c[c.event == "All 9 events"].pivot(index="day", columns="group", values="share_adopted")
+    everything = c.event.iloc[0]      # the first rows are all events combined
+    c = c[c.event == everything].pivot(index="day", columns="group", values="share_adopted")
     fig, ax = plt.subplots(figsize=(9, 4.8), dpi=160)
     for group, color in (("event day", EVENT), ("normal day", NORMAL)):
         ax.plot(c.index, c[group], color=color, lw=2.4, solid_capstyle="round")
@@ -34,7 +35,7 @@ def curve():
     ax.xaxis.label.set(color=MUTED, size=11)
     ax.grid(axis="y", color=GRID, lw=0.8)
     clean(ax)
-    fig.suptitle("Share of waiting cats adopted, 9 free adoption events", x=0.06, ha="left", fontsize=13, color=INK)
+    fig.suptitle(f"Share of waiting cats adopted, {everything.split()[1]} free adoption events", x=0.06, ha="left", fontsize=13, color=INK)
     fig.subplots_adjust(left=0.06, right=0.82, top=0.89, bottom=0.13)
     fig.savefig(OUT / "adoption_curve.png")
 

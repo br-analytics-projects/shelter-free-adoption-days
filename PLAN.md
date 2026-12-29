@@ -155,3 +155,36 @@ so the results tables carry a `rule` column with `corrected` and `original`. The
 
 **Extra tests.** Leaving out one event at a time, summer-only ordinary days and no pandemic days were added after
 seeing the results. They are marked `added later` in `results/repeats.csv`.
+
+## Complete event list, December 29, 2026, before running results on it
+
+**What was wrong.** The first list of events was incomplete. A check of related work turned up an October 2014 fee
+waiver we did not have. A year-by-year search of news and the city's monthly shelter reports then found more.
+
+**What did not change.** The rule for including an event, the matching and the tests. Each event below was sorted by
+the rule alone. The results had been seen for the first list, but not for the new one.
+
+- Added as main events: KittyPalooza 2016 (July 9 to 10), Overcrowding weekend 2018 (October 5 to 7), Black FURiday
+  2018 (November 23 to 25), KittyPalooza 2019 (June 22), Black FURiday 2019 (November 29 to December 1). Two of these
+  were on the first list as unexplained spikes.
+- Moved from main to the repeat test: Clear the Shelters 2022. It was announced as one day, but fees were still
+  waived in September 2022, so its end is not known.
+- Added to the repeat test: KittyPalooza 2018 (June 23), also an unexplained spike before. News reports say one day and
+  the city says June 21 to 25.
+- Added as days that cannot be used: ten periods, listed in `data/events.csv` with the reason for each. Where no end
+  was stated, the block runs 30 days past the last report.
+
+That makes 13 main events, 5 for the repeat test and 16 blocked periods.
+
+**Details this required.**
+
+- Clear the Shelters 2018 has only 2 usable comparison days and Overcrowding weekend 2018 has 5. Their ordinary days
+  in the placebo test get the same small number of comparison days, so the range reflects the extra noise.
+- Two more repeat tests: only events with at least 6 comparison days, and only events with no other waiver in the
+  30 days after they start (this leaves out Discover Love 2017 and KittyPalooza 2019).
+
+There may still be waivers this search missed. The shelter's own list would settle it.
+
+**Result with the complete list.** The 30-day difference is +4.5 points, just outside the ordinary range of -5.5 to +4.2.
+With the first list it was +4.8, just inside a range of -6.2 to +5.4. The difference barely moved. The range got narrower
+because there are more events. Ten of 19 repeat tests put it back inside, so it is described as a close call.

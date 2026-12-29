@@ -8,39 +8,40 @@ for 30 days.
 
 ## Result
 
-Free adoption events clearly got cats adopted sooner. They may also have added adoptions, but the data does
-not prove it.
+Free adoption events clearly got cats adopted sooner. They may also have added some adoptions, but that part is a
+close call.
 
 | Share of waiting cats adopted | Free event | Normal day | Difference | Range on ordinary days |
 |---|---|---|---|---|
-| By the end of the event | 20.4% | 7.8% | +12.7 points | -2.3 to +2.4 |
-| Within 7 days | 33.1% | 23.2% | +9.9 points | -4.6 to +4.1 |
-| Within 30 days | 55.1% | 50.3% | +4.8 points | -6.2 to +5.4 |
+| By the end of the event | 20.5% | 7.8% | +12.7 points | -1.7 to +1.9 |
+| Within 7 days | 31.5% | 21.5% | +10.0 points | -3.8 to +3.2 |
+| Within 30 days | 53.9% | 49.5% | +4.5 points | -5.5 to +4.2 |
 
-9 events from 2014 to 2023, 3,522 matched pairs of cats. The last column is what the same method gives when
-nothing happened. A difference inside that range could be chance. The differences are worked out before
-rounding.
+13 events from 2014 to 2023, 5,674 matched pairs of cats. The last column is what the same method gives when
+nothing happened. A difference inside that range could be chance. The differences are worked out before rounding.
 
 ![Share adopted by day](charts/adoption_curve.png)
 
 ![Events compared with ordinary days](charts/event_vs_ordinary_days.png)
 
-- About 60% of the early lead was gone by day 30, which means many of those cats would have been adopted
-  within the month anyway.
-- Cats adopted during that time did not come back more often: 3.3% returned within 90 days, against 3.7% of
-  the normal-day cats.
+- About 65% of the early lead was gone by day 30, which means many of those cats would have been adopted within the
+  month anyway.
+- Cats adopted during that time came back at about the same rate: 3.7% returned within 90 days, against 3.5% of the
+  normal-day cats.
 
 ### How sure is this?
 
-- The early effect stayed positive in every repeat test, from 7.0 to 15.0 points.
-- The 30-day result is close to the line. It crosses it in 4 of the 13 repeat tests that were compared
-  with ordinary days, including the one planned test among them, which allows for how crowded the shelter was.
-- It leans on two events. Without KittyPalooza 2014 and 2015, the 30-day difference falls from 4.8 to 1.2 points.
-- One matching rule was corrected after the first results. The original rule gives +0.2 points at 30 days,
-  which is also inside its range on ordinary days (-9.8 to +1.4). See the notes in [PLAN.md](PLAN.md).
-- Events happened when the shelter was more crowded than usual, and many came with publicity. This measures
-  the whole event, not the free fee alone.
+- The early effect stayed positive in every repeat test, from 9.6 to 14.0 points.
+- The 30-day result is just outside the ordinary range, which is the test set in the plan. It is close: in 10 of the 19
+  repeat tests that were compared with ordinary days, it falls back inside.
+- It leans on two events. Without KittyPalooza 2014 and 2015, the 30-day difference falls from 4.5 to 2.7 points.
+- Two things were corrected after the first results: one matching rule, and an event list that was missing waivers. With
+  the first list of 9 events the 30-day result was +4.8 points and just inside its range. [PLAN.md](PLAN.md) has both
+  corrections with dates, and the results tables keep the original matching rule beside the corrected one.
+- Events happened when the shelter was usually more crowded, and many came with publicity. This measures the whole
+  event, not the free fee alone.
 - "Waiting" includes cats in foster and medical care, who may not have been available to adopt.
+- Some waivers may still be missing from the list.
 
 ## How it works
 

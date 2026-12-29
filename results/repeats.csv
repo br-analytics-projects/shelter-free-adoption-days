@@ -1,37 +1,49 @@
 version,source,events,pairs,event_end_gap,day_7_gap,day_30_gap,placebo_low,placebo_high,outside_placebo,rule
-Main result,plan,9,3522,12.6633,9.9091,4.7700,-6.1868,5.3993,False,corrected
-Add the 3 events with uncertain dates,plan,12,4529,11.5920,10.3996,5.0121,,,,corrected
-Looser matching,plan,9,3613,12.9255,10.2685,3.9579,,,,corrected
-Comparison days from before the event only,plan,8,2628,12.6712,9.5890,4.2237,,,,corrected
-Comparison days within 30% of the event's cat count,plan,6,2366,14.6661,13.6095,8.8757,,,,corrected
-Allow for crowding,plan,9,3522,13.7126,12.0554,6.4011,-6.8757,4.4576,True,corrected
-Ordinary days from April to September only,added later,9,3522,12.6633,9.9091,4.7700,-5.8442,3.9889,True,corrected
-No ordinary days from the pandemic (January 2020 to June 2021),added later,9,3522,12.6633,9.9091,4.7700,-6.2782,5.6361,False,corrected
-Without KittyPalooza 2014 and 2015,added later,7,2498,6.9656,5.2442,1.1609,-7.1601,6.4018,False,corrected
-Without KittyPalooza 2014,added later,8,3075,10.5366,8.2602,3.4146,-6.6980,5.8177,False,corrected
-Without KittyPalooza 2015,added later,8,2945,10.0509,7.6740,3.1239,-6.6567,5.7699,False,corrected
-Without Discover Love weekend,added later,8,3341,12.7806,9.8474,4.3400,-6.4596,5.6360,False,corrected
-Without KittyPalooza 2017,added later,8,2956,12.5507,10.8593,7.2057,-6.5692,5.8605,True,corrected
-Without Clear the Shelters 2018,added later,8,3081,12.9828,9.6397,4.1870,-6.5948,5.8939,False,corrected
-Without Space emergency weekend,added later,8,2886,14.9688,11.6078,6.7568,-6.5649,5.8168,True,corrected
-Without National Adopt a Shelter Pet Day 2022,added later,8,3364,13.5553,10.9394,5.2616,-6.4916,5.6718,False,corrected
-Without Clear the Shelters 2022,added later,8,3156,13.3080,10.1711,3.7706,-6.6836,5.8652,False,corrected
-Without April Pooches Day 2023,added later,8,3372,13.1079,10.1127,5.0119,-6.4362,5.6630,False,corrected
-Main result,plan,9,3339,9.5238,2.7553,0.2396,-9.7727,1.4271,False,original
-Add the 3 events with uncertain dates,plan,12,4343,8.8879,4.1446,0.9901,,,,original
-Looser matching,plan,9,3453,8.8329,2.4616,0.2317,,,,original
-Comparison days from before the event only,plan,8,2302,8.9487,2.5630,0.4778,,,,original
-Comparison days within 30% of the event's cat count,plan,6,2279,12.8565,9.8728,6.4063,,,,original
-Allow for crowding,plan,9,3339,10.7695,5.5611,2.4016,-10.5170,0.1126,True,original
-Ordinary days from April to September only,added later,9,3339,9.5238,2.7553,0.2396,-8.9614,0.1361,True,original
-No ordinary days from the pandemic (January 2020 to June 2021),added later,9,3339,9.5238,2.7553,0.2396,-9.5123,1.8773,False,original
-Without KittyPalooza 2014 and 2015,added later,7,2335,3.5974,-2.6981,-3.6831,-10.6811,2.2913,False,original
-Without KittyPalooza 2014,added later,8,2905,7.3666,0.9639,-0.8262,-10.1862,1.8340,False,original
-Without KittyPalooza 2015,added later,8,2769,6.7895,0.0361,-1.9502,-10.1011,1.7594,False,original
-Without Discover Love weekend,added later,8,3158,9.6263,2.5966,-0.1900,-10.0047,1.7225,False,original
-Without KittyPalooza 2017,added later,8,2886,9.9792,3.7076,2.2176,-10.1131,1.8818,True,original
-Without Clear the Shelters 2018,added later,8,2898,9.4548,1.9324,-0.2070,-10.0973,1.9073,False,original
-Without Space emergency weekend,added later,8,2704,11.7604,3.9571,1.5163,-10.0499,1.7840,False,original
-Without National Adopt a Shelter Pet Day 2022,added later,8,3190,10.4075,3.8558,0.8777,-9.9556,1.7176,False,original
-Without Clear the Shelters 2022,added later,8,3010,10.1329,4.1528,0.1661,-10.1232,1.8439,False,original
-Without April Pooches Day 2023,added later,8,3192,10.0564,3.3521,0.5013,-9.9983,1.6480,False,original
+Main result,plan,13,5674,12.6718,9.9577,4.4589,-5.5260,4.2273,True,corrected
+Add the 5 events with uncertain dates,plan,18,7413,11.9115,10.0364,4.7619,,,,corrected
+Looser matching,plan,13,5787,12.6318,9.6941,4.1472,,,,corrected
+Comparison days from before the event only,plan,12,4355,11.2514,8.6567,4.4087,,,,corrected
+Comparison days within 30% of the event's cat count,plan,11,4848,13.5520,13.0569,8.6015,,,,corrected
+Allow for crowding,plan,13,5674,13.3429,11.3455,5.5955,-5.9992,3.5407,True,corrected
+Only events with at least 6 comparison days,plan,11,4889,13.5815,10.3702,4.9703,-5.9444,4.6007,True,corrected
+Only events with no other waiver in the next 30 days,plan,11,4804,12.6561,10.0541,3.9967,-5.8730,4.5906,False,corrected
+Ordinary days from April to September only,added later,13,5674,12.6718,9.9577,4.4589,-5.4239,3.6000,True,corrected
+No ordinary days from the pandemic (January 2020 to June 2021),added later,13,5674,12.6718,9.9577,4.4589,-5.5285,4.1970,True,corrected
+Without KittyPalooza 2014 and 2015,added later,11,4653,9.5637,7.4361,2.6649,-5.9262,4.7962,False,corrected
+Without KittyPalooza 2014,added later,12,5230,11.3767,8.9675,3.8241,-5.7539,4.4035,False,corrected
+Without KittyPalooza 2015,added later,12,5097,11.1634,8.6718,3.4726,-5.7444,4.4264,False,corrected
+Without KittyPalooza 2016,added later,12,5115,11.3392,9.1105,4.3597,-5.7419,4.4432,False,corrected
+Without Discover Love weekend,added later,12,5493,12.7435,9.9217,4.1871,-5.6614,4.3298,False,corrected
+Without KittyPalooza 2017,added later,12,5108,12.6077,10.5129,5.8340,-5.7803,4.4607,True,corrected
+Without Clear the Shelters 2018,added later,12,5276,12.8696,9.6475,3.8476,-5.8133,4.3795,False,corrected
+Without Overcrowding weekend 2018,added later,12,5287,13.3157,10.6488,5.5419,-5.7248,4.4301,True,corrected
+Without Black FURiday 2018,added later,12,5268,13.3827,10.4214,4.0433,-5.6906,4.4889,False,corrected
+Without KittyPalooza 2019,added later,12,4985,12.5777,10.0903,4.3129,-5.6421,4.4422,False,corrected
+Without Space emergency weekend,added later,12,5038,13.9936,10.9369,5.5578,-5.7306,4.4969,True,corrected
+Without Black FURiday 2019,added later,12,5151,13.1237,9.8039,3.6498,-5.7045,4.4840,False,corrected
+Without National Adopt a Shelter Pet Day 2022,added later,12,5516,13.2161,10.5874,4.7498,-5.6553,4.3586,True,corrected
+Without April Pooches Day 2023,added later,12,5524,12.9435,10.0833,4.5981,-5.6516,4.3590,True,corrected
+Main result,plan,13,5368,8.9419,3.9866,1.8629,-9.0140,0.2084,True,original
+Add the 5 events with uncertain dates,plan,18,6939,8.6324,4.4675,2.3490,,,,original
+Looser matching,plan,13,5499,8.8925,3.7098,1.5094,,,,original
+Comparison days from before the event only,plan,12,3819,7.6460,2.1733,1.7544,,,,original
+Comparison days within 30% of the event's cat count,plan,11,4563,11.1549,9.1606,6.6842,,,,original
+Allow for crowding,plan,13,5368,9.6930,5.6606,3.2328,-9.6049,-0.7811,True,original
+Only events with at least 6 comparison days,plan,11,4620,9.3290,3.7013,1.9481,-9.6030,0.3444,True,original
+Only events with no other waiver in the next 30 days,plan,11,4579,8.5827,3.7563,1.4414,-9.2999,0.5322,True,original
+Ordinary days from April to September only,added later,13,5368,8.9419,3.9866,1.8629,-8.5348,-0.2416,True,original
+No ordinary days from the pandemic (January 2020 to June 2021),added later,13,5368,8.9419,3.9866,1.8629,-8.7031,0.4790,True,original
+Without KittyPalooza 2014 and 2015,added later,11,4371,5.7881,1.2812,0.0229,-9.4099,0.7098,False,original
+Without KittyPalooza 2014,added later,12,4941,7.7515,2.9751,1.2750,-9.1896,0.4952,True,original
+Without KittyPalooza 2015,added later,12,4798,7.2947,2.5636,0.7920,-9.1590,0.4998,True,original
+Without KittyPalooza 2016,added later,12,4847,8.1906,3.8168,1.8362,-9.1708,0.5061,True,original
+Without Discover Love weekend,added later,12,5187,8.9840,3.9329,1.6580,-9.1421,0.4022,True,original
+Without KittyPalooza 2017,added later,12,4915,9.1556,4.6592,3.1740,-9.2173,0.4912,True,original
+Without Clear the Shelters 2018,added later,12,5006,8.8094,3.3160,1.0787,-9.3686,0.2411,True,original
+Without Overcrowding weekend 2018,added later,12,4982,9.4340,4.3958,2.7298,-9.1893,0.3453,True,original
+Without Black FURiday 2018,added later,12,4962,9.7944,4.5546,1.7130,-9.1384,0.4515,True,original
+Without KittyPalooza 2019,added later,12,4760,8.5504,3.8235,1.6807,-9.1244,0.4309,True,original
+Without Space emergency weekend,added later,12,4733,10.1416,4.8384,2.8101,-9.0786,0.4034,True,original
+Without Black FURiday 2019,added later,12,4845,9.3498,3.7977,1.0733,-9.1027,0.3819,True,original
+Without National Adopt a Shelter Pet Day 2022,added later,12,5219,9.4654,4.6944,2.2993,-9.0726,0.2845,True,original
+Without April Pooches Day 2023,added later,12,5221,9.2511,4.3861,2.0686,-9.0738,0.2837,True,original

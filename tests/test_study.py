@@ -58,7 +58,7 @@ def test_comparison_days_avoid_every_waiver():
     for e in events:
         if e.use != "block":
             days = m.comparison_days(e.start, events)
-            assert 6 <= len(days) <= 12
+            assert 1 <= len(days) <= 12
             assert all(d.weekday() == e.start.weekday() for d in days)
             assert all(m.is_clear(d, events) for d in days)
 
