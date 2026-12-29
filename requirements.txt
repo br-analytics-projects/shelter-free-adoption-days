@@ -1,3 +1,7 @@
 duckdb
+matplotlib
+numpy
 pandas
 pytest
+scipy
+tzdata

@@ -1,0 +1,7 @@
+measure,event,normal,gap,placebo_middle,placebo_low,placebo_high,outside_placebo,share_of_draws_this_high,rule
+event_end,20.4145,7.7513,12.6633,0.0166,-2.2591,2.4046,True,0.0000,corrected
+day_7,33.1062,23.1970,9.9091,-0.1986,-4.6372,4.0926,True,0.0000,corrected
+day_30,55.0539,50.2839,4.7700,-0.4817,-6.1868,5.3993,False,0.0403,corrected
+event_end,19.6765,10.1527,9.5238,-1.2283,-3.7407,1.3456,True,0.0000,original
+day_7,32.6445,29.8892,2.7553,-3.8461,-8.7016,0.6802,True,0.0021,original
+day_30,54.5373,54.2977,0.2396,-4.0623,-9.7727,1.4271,False,0.0646,original

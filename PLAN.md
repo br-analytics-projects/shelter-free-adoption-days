@@ -139,3 +139,19 @@ close that gap. It is reported for every event instead, and checked two ways:
   in before October 2013 are missing from the data.
 - Combined placebo: draw one placebo day per event, weight them the same way as the real events, repeat 10,000
   times. The real result counts as an effect if it falls outside the middle 95% of those draws.
+
+## Correction made December 29, 2026, after seeing the first results
+
+**What was wrong.** On ordinary days the two groups should come out about equal. They did not: ordinary days
+centered on 4.1 points below zero at day 30. The cause was the rule "a comparison cat is used once per event".
+A cat that waits a long time is in care on several comparison days (2.9 on average). Counting it once leaves out
+slow-to-adopt cats, so the normal days look better than they were.
+
+**The fix.** A comparison cat is now a candidate on every comparison day it was in care, and each of those days
+is used once. Ordinary days then center on about zero. Nothing else changed.
+
+**Both versions are reported.** The original rule was approved before any results were run and this one was not,
+so the results tables carry a `rule` column with `corrected` and `original`. They lead to the same answer at day 30.
+
+**Extra tests.** Leaving out one event at a time, summer-only ordinary days and no pandemic days were added after
+seeing the results. They are marked `added later` in `results/repeats.csv`.

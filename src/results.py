@@ -1,6 +1,10 @@
 """Compare adoption between matched event cats and normal-day cats, then test the result.
 
-Run: python src/results.py      (needs data/shelter.duckdb from src/build_stays.py)
+Every step runs under two versions of one matching rule (see the December 29 notes in PLAN.md):
+  corrected  a cat in care on several comparison days is a candidate on each of them
+  original   each comparison cat is used once per event, which favors cats adopted quickly
+
+Run: python src/results.py      (needs data/shelter.duckdb from src/build_stays.py, takes about 5 minutes)
 Writes one CSV per table to results/.
 """
 
@@ -20,6 +24,8 @@ MIN_DAYS = 6
 DRAWS = 10_000
 SEED = 20261229
 MEASURES = ["event_end", "day_7", "day_30"]
+GAPS = [f"{k}_gap" for k in MEASURES]
+RULES = {"corrected": "day", "original": "cat"}
 
 
 def add_results(pairs, length):
@@ -94,70 +100,120 @@ def placebo_dates(events, weekday):
         day += timedelta(days=1)
 
 
-def run_placebo(cats, events, main):
+def run_placebo(cats, events, main, once_per):
     """Every ordinary day, once for each event weekday and length."""
     rows = []
     for weekday, length in sorted({(r.start.weekday(), r.length) for r in main.itertuples()}):
         for day, comps in placebo_dates(events, weekday):
-            row, _ = run_day(cats, day, length, events, days=comps)
+            row, _ = run_day(cats, day, length, events, days=comps, once_per=once_per)
             rows.append({"weekday": weekday, "length": length, **row})
     return pd.DataFrame(rows)
 
 
-def draw_placebo(main, placebo, columns, draws=DRAWS, seed=SEED):
+def draw_placebo(main, placebo, draws=DRAWS, seed=SEED):
     """Combined result of one random ordinary day per event, repeated many times."""
     rng = np.random.default_rng(seed)
-    total = np.zeros((draws, len(columns)))
+    total = np.zeros((draws, len(GAPS)))
     for r in main.itertuples():
-        same = placebo[(placebo.weekday == r.start.weekday()) & (placebo.length == r.length)][columns].to_numpy()
+        same = placebo[(placebo.weekday == r.start.weekday()) & (placebo.length == r.length)][GAPS].to_numpy()
         total += r.pairs * same[rng.integers(len(same), size=draws)]
-    return pd.DataFrame(total / main.pairs.sum(), columns=columns)
+    return pd.DataFrame(total / main.pairs.sum(), columns=GAPS)
 
 
-def main():
-    con = duckdb.connect(str(ROOT / "data" / "shelter.duckdb"), read_only=True)
-    cats, events = m.load_cats(con), m.load_events()
-    OUT.mkdir(exist_ok=True)
-
-    main_rows, pairs = run_events(cats, events)
-    placebo = run_placebo(cats, events, main_rows)
-    gaps = [f"{k}_gap" for k in MEASURES]
-    draws = draw_placebo(main_rows, placebo, gaps)
-    combined = []
+def against_placebo(main, placebo):
+    """The combined gap for each measure beside the middle 95% of ordinary days."""
+    draws, rows = draw_placebo(main, placebo), []
     for k in MEASURES:
-        d, real = draws[f"{k}_gap"], combine(main_rows, k)
+        d, real = draws[f"{k}_gap"], combine(main, k)
         low, high = np.percentile(d, [2.5, 97.5])
-        combined.append({"measure": k, "event": np.average(main_rows[f"{k}_event"], weights=main_rows.pairs),
-                         "normal": np.average(main_rows[f"{k}_normal"], weights=main_rows.pairs),
-                         "gap": real, "placebo_middle": d.median(), "placebo_low": low, "placebo_high": high,
-                         "outside_placebo": not low <= real <= high,
-                         "draws_at_least_this_high": (d >= real).mean()})
-    combined = pd.DataFrame(combined)
+        rows.append({"measure": k, "event": np.average(main[f"{k}_event"], weights=main.pairs),
+                     "normal": np.average(main[f"{k}_normal"], weights=main.pairs),
+                     "gap": real, "placebo_middle": d.median(), "placebo_low": low, "placebo_high": high,
+                     "outside_placebo": not low <= real <= high,
+                     "share_of_draws_this_high": (d >= real).mean()})
+    return pd.DataFrame(rows)
 
-    repeats = []
+
+def allow_for_crowding(main, placebo):
+    """Remove the part of each gap that goes with being more crowded than the comparison days.
+
+    The size of that link comes from ordinary days only.
+    """
+    main, placebo = main.copy(), placebo.copy()
+    for g in GAPS:
+        slope = np.polyfit(placebo.crowding, placebo[g], 1)[0]
+        main[g] -= slope * main.crowding
+        placebo[g] -= slope * placebo.crowding
+    return main, placebo
+
+
+def repeat_tests(cats, events, main, placebo, once_per):
+    """The day 30 result under other reasonable choices, each beside ordinary days."""
+    when = pd.to_datetime(placebo.start)
+    versions = [("Main result", "plan", main, placebo)]
     for name, options in {
-        "Main result": {},
         "Add the 3 events with uncertain dates": {"uses": ("main", "sensitivity")},
         "Looser matching": {"exact": ("age_group", "wait_group")},
         "Comparison days from before the event only": {"only_before": True},
         "Comparison days within 30% of the event's cat count": {"similar_crowding": True},
     }.items():
-        rows, _ = run_events(cats, events, **options)
-        repeats.append({"version": name, "events": len(rows), "pairs": rows.pairs.sum(),
-                        **{f"{k}_gap": combine(rows, k) for k in MEASURES}})
-    repeats = pd.DataFrame(repeats)
+        rows, _ = run_events(cats, events, once_per=once_per, **options)
+        versions.append((name, "plan", rows, None))
+    versions.append(("Allow for crowding", "plan", *allow_for_crowding(main, placebo)))
+    # Not in the plan. Added after seeing the results, to try to break them.
+    versions += [
+        ("Ordinary days from April to September only", "added later", main, placebo[when.dt.month.between(4, 9)]),
+        ("No ordinary days from the pandemic (January 2020 to June 2021)", "added later", main,
+         placebo[~when.between("2020-01-15", "2021-06-30")]),
+        ("Without KittyPalooza 2014 and 2015", "added later",
+         main[~main.event.isin(["KittyPalooza 2014", "KittyPalooza 2015"])], placebo),
+        *[(f"Without {e}", "added later", main[main.event != e], placebo) for e in main.event],
+    ]
+    out = []
+    for name, source, rows, p in versions:
+        row = {"version": name, "source": source, "events": len(rows), "pairs": rows.pairs.sum(),
+               **{g: np.average(rows[g], weights=rows.pairs) for g in GAPS}}
+        if p is not None:
+            day_30 = against_placebo(rows, p).iloc[2]
+            row |= {"placebo_low": day_30.placebo_low, "placebo_high": day_30.placebo_high,
+                    "outside_placebo": day_30.outside_placebo}
+        out.append(row)
+    return pd.DataFrame(out)
 
-    for name, table in {"events": main_rows, "combined": combined, "placebo_days": placebo,
-                        "repeats": repeats}.items():
+
+def adoption_curve(pairs, last_day=30):
+    """Share adopted by each day after the start, for both groups, by event and combined."""
+    rows = []
+    for name, p in [("All 9 events", pairs), *pairs.groupby("event", sort=False)]:
+        for side in ("event", "normal"):
+            days = (p[f"outcome_date_{side}"] - p[f"day_{side}"]).dt.days.where(p[f"adopted_{side}"].astype(bool))
+            rows += [{"event": name, "group": f"{side} day", "day": d, "pairs": len(p),
+                      "share_adopted": 100 * (days <= d).mean()} for d in range(last_day + 1)]
+    return pd.DataFrame(rows)
+
+
+def main():
+    con = duckdb.connect(str(ROOT / "data" / "shelter.duckdb"), read_only=True)
+    cats, events = m.load_cats(con), m.load_events()
+    tables = {"events": [], "combined": [], "placebo_days": [], "repeats": []}
+    for rule, once_per in RULES.items():
+        rows, pairs = run_events(cats, events, once_per=once_per)
+        placebo = run_placebo(cats, events, rows, once_per)
+        tables["events"].append(rows.assign(rule=rule))
+        tables["placebo_days"].append(placebo.assign(rule=rule))
+        tables["combined"].append(against_placebo(rows, placebo).assign(rule=rule))
+        tables["repeats"].append(repeat_tests(cats, events, rows, placebo, once_per).assign(rule=rule))
+        if rule == "corrected":
+            curve = adoption_curve(pairs)
+    OUT.mkdir(exist_ok=True)
+    tables = {k: pd.concat(v, ignore_index=True) for k, v in tables.items()} | {"adoption_curve": curve}
+    for name, table in tables.items():
         table.to_csv(OUT / f"{name}.csv", index=False, float_format="%.4f", lineterminator="\n")
-    return main_rows, pairs, placebo, draws, combined, repeats
+    return tables
 
 
 if __name__ == "__main__":
     pd.set_option("display.width", 250, "display.max_columns", 50, "display.precision", 1)
-    main_rows, _, placebo, _, combined, repeats = main()
-    print(main_rows[["event", "event_cats", "pairs", *[f"{k}_gap" for k in MEASURES],
-                     "day_30_low", "day_30_high"]].to_string(index=False))
-    print(combined.to_string(index=False))
-    print(repeats.to_string(index=False))
-    print(placebo.groupby(["weekday", "length"]).size())
+    t = main()
+    print(t["combined"].to_string(index=False))
+    print(t["repeats"].drop(columns=["source"]).to_string(index=False))

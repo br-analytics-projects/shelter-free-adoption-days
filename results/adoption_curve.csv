@@ -1,0 +1,621 @@
+event,group,day,pairs,share_adopted
+All 9 events,event day,0,3522,14.1681
+All 9 events,event day,1,3522,20.1590
+All 9 events,event day,2,3522,23.4810
+All 9 events,event day,3,3522,26.2351
+All 9 events,event day,4,3522,28.2226
+All 9 events,event day,5,3522,30.0398
+All 9 events,event day,6,3522,31.5446
+All 9 events,event day,7,3522,33.1062
+All 9 events,event day,8,3522,33.8444
+All 9 events,event day,9,3522,34.8098
+All 9 events,event day,10,3522,36.5133
+All 9 events,event day,11,3522,37.5923
+All 9 events,event day,12,3522,38.9267
+All 9 events,event day,13,3522,39.8637
+All 9 events,event day,14,3522,41.6525
+All 9 events,event day,15,3522,42.9585
+All 9 events,event day,16,3522,43.8955
+All 9 events,event day,17,3522,45.1732
+All 9 events,event day,18,3522,45.9398
+All 9 events,event day,19,3522,46.5645
+All 9 events,event day,20,3522,47.3878
+All 9 events,event day,21,3522,48.5236
+All 9 events,event day,22,3522,49.2050
+All 9 events,event day,23,3522,50.2271
+All 9 events,event day,24,3522,50.9086
+All 9 events,event day,25,3522,51.5048
+All 9 events,event day,26,3522,52.0159
+All 9 events,event day,27,3522,52.6689
+All 9 events,event day,28,3522,53.6627
+All 9 events,event day,29,3522,54.3725
+All 9 events,event day,30,3522,55.0539
+All 9 events,normal day,0,3522,4.7132
+All 9 events,normal day,1,3522,7.7797
+All 9 events,normal day,2,3522,10.8177
+All 9 events,normal day,3,3522,14.8211
+All 9 events,normal day,4,3522,16.8086
+All 9 events,normal day,5,3522,18.3702
+All 9 events,normal day,6,3522,19.9602
+All 9 events,normal day,7,3522,23.1970
+All 9 events,normal day,8,3522,25.1278
+All 9 events,normal day,9,3522,26.7178
+All 9 events,normal day,10,3522,28.4497
+All 9 events,normal day,11,3522,29.4719
+All 9 events,normal day,12,3522,30.5792
+All 9 events,normal day,13,3522,31.8853
+All 9 events,normal day,14,3522,34.0999
+All 9 events,normal day,15,3522,35.2073
+All 9 events,normal day,16,3522,36.0875
+All 9 events,normal day,17,3522,37.4219
+All 9 events,normal day,18,3522,38.5860
+All 9 events,normal day,19,3522,39.6366
+All 9 events,normal day,20,3522,40.6303
+All 9 events,normal day,21,3522,42.5043
+All 9 events,normal day,22,3522,43.4696
+All 9 events,normal day,23,3522,44.0943
+All 9 events,normal day,24,3522,45.0312
+All 9 events,normal day,25,3522,45.9398
+All 9 events,normal day,26,3522,46.6212
+All 9 events,normal day,27,3522,47.4730
+All 9 events,normal day,28,3522,48.8927
+All 9 events,normal day,29,3522,49.7161
+All 9 events,normal day,30,3522,50.2839
+KittyPalooza 2014,event day,0,447,26.1745
+KittyPalooza 2014,event day,1,447,39.3736
+KittyPalooza 2014,event day,2,447,42.9530
+KittyPalooza 2014,event day,3,447,44.0716
+KittyPalooza 2014,event day,4,447,46.5324
+KittyPalooza 2014,event day,5,447,48.0984
+KittyPalooza 2014,event day,6,447,48.9933
+KittyPalooza 2014,event day,7,447,49.4407
+KittyPalooza 2014,event day,8,447,50.5593
+KittyPalooza 2014,event day,9,447,50.7830
+KittyPalooza 2014,event day,10,447,51.6779
+KittyPalooza 2014,event day,11,447,51.9016
+KittyPalooza 2014,event day,12,447,52.3490
+KittyPalooza 2014,event day,13,447,52.7964
+KittyPalooza 2014,event day,14,447,54.8098
+KittyPalooza 2014,event day,15,447,55.9284
+KittyPalooza 2014,event day,16,447,56.3758
+KittyPalooza 2014,event day,17,447,57.9418
+KittyPalooza 2014,event day,18,447,59.0604
+KittyPalooza 2014,event day,19,447,59.5078
+KittyPalooza 2014,event day,20,447,61.2975
+KittyPalooza 2014,event day,21,447,62.1924
+KittyPalooza 2014,event day,22,447,62.4161
+KittyPalooza 2014,event day,23,447,62.6398
+KittyPalooza 2014,event day,24,447,63.5347
+KittyPalooza 2014,event day,25,447,63.5347
+KittyPalooza 2014,event day,26,447,63.5347
+KittyPalooza 2014,event day,27,447,63.7584
+KittyPalooza 2014,event day,28,447,63.9821
+KittyPalooza 2014,event day,29,447,64.6532
+KittyPalooza 2014,event day,30,447,64.8770
+KittyPalooza 2014,normal day,0,447,7.6063
+KittyPalooza 2014,normal day,1,447,12.0805
+KittyPalooza 2014,normal day,2,447,14.9888
+KittyPalooza 2014,normal day,3,447,18.3445
+KittyPalooza 2014,normal day,4,447,21.0291
+KittyPalooza 2014,normal day,5,447,21.7002
+KittyPalooza 2014,normal day,6,447,23.2662
+KittyPalooza 2014,normal day,7,447,28.1879
+KittyPalooza 2014,normal day,8,447,31.0962
+KittyPalooza 2014,normal day,9,447,32.2148
+KittyPalooza 2014,normal day,10,447,33.3333
+KittyPalooza 2014,normal day,11,447,33.7808
+KittyPalooza 2014,normal day,12,447,35.5705
+KittyPalooza 2014,normal day,13,447,36.2416
+KittyPalooza 2014,normal day,14,447,38.0313
+KittyPalooza 2014,normal day,15,447,40.0447
+KittyPalooza 2014,normal day,16,447,40.4922
+KittyPalooza 2014,normal day,17,447,40.9396
+KittyPalooza 2014,normal day,18,447,41.1633
+KittyPalooza 2014,normal day,19,447,42.9530
+KittyPalooza 2014,normal day,20,447,42.9530
+KittyPalooza 2014,normal day,21,447,43.6242
+KittyPalooza 2014,normal day,22,447,45.1902
+KittyPalooza 2014,normal day,23,447,45.6376
+KittyPalooza 2014,normal day,24,447,46.5324
+KittyPalooza 2014,normal day,25,447,46.9799
+KittyPalooza 2014,normal day,26,447,47.6510
+KittyPalooza 2014,normal day,27,447,48.0984
+KittyPalooza 2014,normal day,28,447,49.2170
+KittyPalooza 2014,normal day,29,447,50.5593
+KittyPalooza 2014,normal day,30,447,50.7830
+KittyPalooza 2015,event day,0,577,20.1040
+KittyPalooza 2015,event day,1,577,33.4489
+KittyPalooza 2015,event day,2,577,35.3553
+KittyPalooza 2015,event day,3,577,37.7816
+KittyPalooza 2015,event day,4,577,39.6880
+KittyPalooza 2015,event day,5,577,40.9012
+KittyPalooza 2015,event day,6,577,42.6343
+KittyPalooza 2015,event day,7,577,44.1941
+KittyPalooza 2015,event day,8,577,44.5407
+KittyPalooza 2015,event day,9,577,45.5806
+KittyPalooza 2015,event day,10,577,47.4870
+KittyPalooza 2015,event day,11,577,48.0069
+KittyPalooza 2015,event day,12,577,49.5667
+KittyPalooza 2015,event day,13,577,50.2600
+KittyPalooza 2015,event day,14,577,51.9931
+KittyPalooza 2015,event day,15,577,53.2062
+KittyPalooza 2015,event day,16,577,53.2062
+KittyPalooza 2015,event day,17,577,54.5927
+KittyPalooza 2015,event day,18,577,54.5927
+KittyPalooza 2015,event day,19,577,54.9393
+KittyPalooza 2015,event day,20,577,55.6326
+KittyPalooza 2015,event day,21,577,57.0191
+KittyPalooza 2015,event day,22,577,57.7123
+KittyPalooza 2015,event day,23,577,58.7522
+KittyPalooza 2015,event day,24,577,58.7522
+KittyPalooza 2015,event day,25,577,59.4454
+KittyPalooza 2015,event day,26,577,59.6187
+KittyPalooza 2015,event day,27,577,60.1386
+KittyPalooza 2015,event day,28,577,61.8718
+KittyPalooza 2015,event day,29,577,62.3917
+KittyPalooza 2015,event day,30,577,62.3917
+KittyPalooza 2015,normal day,0,577,5.0260
+KittyPalooza 2015,normal day,1,577,7.4523
+KittyPalooza 2015,normal day,2,577,10.3986
+KittyPalooza 2015,normal day,3,577,14.9047
+KittyPalooza 2015,normal day,4,577,15.7712
+KittyPalooza 2015,normal day,5,577,17.5043
+KittyPalooza 2015,normal day,6,577,18.8908
+KittyPalooza 2015,normal day,7,577,22.8769
+KittyPalooza 2015,normal day,8,577,24.9567
+KittyPalooza 2015,normal day,9,577,26.8631
+KittyPalooza 2015,normal day,10,577,28.2496
+KittyPalooza 2015,normal day,11,577,28.9428
+KittyPalooza 2015,normal day,12,577,29.6360
+KittyPalooza 2015,normal day,13,577,30.6759
+KittyPalooza 2015,normal day,14,577,33.6222
+KittyPalooza 2015,normal day,15,577,34.6620
+KittyPalooza 2015,normal day,16,577,35.3553
+KittyPalooza 2015,normal day,17,577,37.7816
+KittyPalooza 2015,normal day,18,577,38.4749
+KittyPalooza 2015,normal day,19,577,40.3813
+KittyPalooza 2015,normal day,20,577,41.0745
+KittyPalooza 2015,normal day,21,577,44.1941
+KittyPalooza 2015,normal day,22,577,44.7140
+KittyPalooza 2015,normal day,23,577,44.7140
+KittyPalooza 2015,normal day,24,577,45.2340
+KittyPalooza 2015,normal day,25,577,45.9272
+KittyPalooza 2015,normal day,26,577,46.7938
+KittyPalooza 2015,normal day,27,577,47.4870
+KittyPalooza 2015,normal day,28,577,48.3536
+KittyPalooza 2015,normal day,29,577,49.0468
+KittyPalooza 2015,normal day,30,577,49.2201
+Discover Love weekend,event day,0,181,13.2597
+Discover Love weekend,event day,1,181,17.6796
+Discover Love weekend,event day,2,181,18.7845
+Discover Love weekend,event day,3,181,22.0994
+Discover Love weekend,event day,4,181,24.3094
+Discover Love weekend,event day,5,181,25.4144
+Discover Love weekend,event day,6,181,25.4144
+Discover Love weekend,event day,7,181,27.0718
+Discover Love weekend,event day,8,181,27.0718
+Discover Love weekend,event day,9,181,28.7293
+Discover Love weekend,event day,10,181,30.9392
+Discover Love weekend,event day,11,181,32.0442
+Discover Love weekend,event day,12,181,35.3591
+Discover Love weekend,event day,13,181,35.9116
+Discover Love weekend,event day,14,181,41.9890
+Discover Love weekend,event day,15,181,44.1989
+Discover Love weekend,event day,16,181,45.8564
+Discover Love weekend,event day,17,181,46.9613
+Discover Love weekend,event day,18,181,46.9613
+Discover Love weekend,event day,19,181,48.0663
+Discover Love weekend,event day,20,181,48.0663
+Discover Love weekend,event day,21,181,48.6188
+Discover Love weekend,event day,22,181,48.6188
+Discover Love weekend,event day,23,181,48.6188
+Discover Love weekend,event day,24,181,49.1713
+Discover Love weekend,event day,25,181,49.7238
+Discover Love weekend,event day,26,181,49.7238
+Discover Love weekend,event day,27,181,49.7238
+Discover Love weekend,event day,28,181,49.7238
+Discover Love weekend,event day,29,181,49.7238
+Discover Love weekend,event day,30,181,50.2762
+Discover Love weekend,normal day,0,181,4.9724
+Discover Love weekend,normal day,1,181,7.1823
+Discover Love weekend,normal day,2,181,8.2873
+Discover Love weekend,normal day,3,181,11.6022
+Discover Love weekend,normal day,4,181,11.6022
+Discover Love weekend,normal day,5,181,13.2597
+Discover Love weekend,normal day,6,181,14.3646
+Discover Love weekend,normal day,7,181,16.0221
+Discover Love weekend,normal day,8,181,16.5746
+Discover Love weekend,normal day,9,181,17.1271
+Discover Love weekend,normal day,10,181,18.7845
+Discover Love weekend,normal day,11,181,18.7845
+Discover Love weekend,normal day,12,181,20.9945
+Discover Love weekend,normal day,13,181,23.2044
+Discover Love weekend,normal day,14,181,24.3094
+Discover Love weekend,normal day,15,181,24.8619
+Discover Love weekend,normal day,16,181,25.4144
+Discover Love weekend,normal day,17,181,27.6243
+Discover Love weekend,normal day,18,181,28.1768
+Discover Love weekend,normal day,19,181,29.2818
+Discover Love weekend,normal day,20,181,29.8343
+Discover Love weekend,normal day,21,181,30.9392
+Discover Love weekend,normal day,22,181,33.1492
+Discover Love weekend,normal day,23,181,33.7017
+Discover Love weekend,normal day,24,181,34.8066
+Discover Love weekend,normal day,25,181,35.3591
+Discover Love weekend,normal day,26,181,35.3591
+Discover Love weekend,normal day,27,181,35.3591
+Discover Love weekend,normal day,28,181,36.4641
+Discover Love weekend,normal day,29,181,37.5691
+Discover Love weekend,normal day,30,181,37.5691
+KittyPalooza 2017,event day,0,566,17.8445
+KittyPalooza 2017,event day,1,566,21.7314
+KittyPalooza 2017,event day,2,566,22.9682
+KittyPalooza 2017,event day,3,566,23.3216
+KittyPalooza 2017,event day,4,566,23.6749
+KittyPalooza 2017,event day,5,566,24.9117
+KittyPalooza 2017,event day,6,566,25.7951
+KittyPalooza 2017,event day,7,566,27.7385
+KittyPalooza 2017,event day,8,566,28.2686
+KittyPalooza 2017,event day,9,566,28.6219
+KittyPalooza 2017,event day,10,566,30.7420
+KittyPalooza 2017,event day,11,566,31.4488
+KittyPalooza 2017,event day,12,566,32.3322
+KittyPalooza 2017,event day,13,566,33.3922
+KittyPalooza 2017,event day,14,566,34.8057
+KittyPalooza 2017,event day,15,566,34.8057
+KittyPalooza 2017,event day,16,566,35.8657
+KittyPalooza 2017,event day,17,566,37.4558
+KittyPalooza 2017,event day,18,566,38.6926
+KittyPalooza 2017,event day,19,566,39.2226
+KittyPalooza 2017,event day,20,566,39.3993
+KittyPalooza 2017,event day,21,566,39.9293
+KittyPalooza 2017,event day,22,566,39.9293
+KittyPalooza 2017,event day,23,566,40.1060
+KittyPalooza 2017,event day,24,566,41.5194
+KittyPalooza 2017,event day,25,566,41.8728
+KittyPalooza 2017,event day,26,566,42.5795
+KittyPalooza 2017,event day,27,566,43.6396
+KittyPalooza 2017,event day,28,566,45.7597
+KittyPalooza 2017,event day,29,566,46.4664
+KittyPalooza 2017,event day,30,566,47.1731
+KittyPalooza 2017,normal day,0,566,3.0035
+KittyPalooza 2017,normal day,1,566,8.4806
+KittyPalooza 2017,normal day,2,566,11.4841
+KittyPalooza 2017,normal day,3,566,15.5477
+KittyPalooza 2017,normal day,4,566,17.3145
+KittyPalooza 2017,normal day,5,566,19.0813
+KittyPalooza 2017,normal day,6,566,20.3180
+KittyPalooza 2017,normal day,7,566,22.7915
+KittyPalooza 2017,normal day,8,566,24.9117
+KittyPalooza 2017,normal day,9,566,25.9717
+KittyPalooza 2017,normal day,10,566,29.8587
+KittyPalooza 2017,normal day,11,566,30.9187
+KittyPalooza 2017,normal day,12,566,32.3322
+KittyPalooza 2017,normal day,13,566,33.7456
+KittyPalooza 2017,normal day,14,566,36.2191
+KittyPalooza 2017,normal day,15,566,37.6325
+KittyPalooza 2017,normal day,16,566,38.5159
+KittyPalooza 2017,normal day,17,566,40.6360
+KittyPalooza 2017,normal day,18,566,42.4028
+KittyPalooza 2017,normal day,19,566,42.9329
+KittyPalooza 2017,normal day,20,566,44.3463
+KittyPalooza 2017,normal day,21,566,47.5265
+KittyPalooza 2017,normal day,22,566,48.0565
+KittyPalooza 2017,normal day,23,566,48.5866
+KittyPalooza 2017,normal day,24,566,49.6466
+KittyPalooza 2017,normal day,25,566,51.2367
+KittyPalooza 2017,normal day,26,566,51.5901
+KittyPalooza 2017,normal day,27,566,52.4735
+KittyPalooza 2017,normal day,28,566,54.5936
+KittyPalooza 2017,normal day,29,566,54.9470
+KittyPalooza 2017,normal day,30,566,55.1237
+Clear the Shelters 2018,event day,0,441,15.6463
+Clear the Shelters 2018,event day,1,441,20.1814
+Clear the Shelters 2018,event day,2,441,22.6757
+Clear the Shelters 2018,event day,3,441,26.3039
+Clear the Shelters 2018,event day,4,441,28.1179
+Clear the Shelters 2018,event day,5,441,29.0249
+Clear the Shelters 2018,event day,6,441,30.8390
+Clear the Shelters 2018,event day,7,441,32.6531
+Clear the Shelters 2018,event day,8,441,34.6939
+Clear the Shelters 2018,event day,9,441,37.4150
+Clear the Shelters 2018,event day,10,441,38.7755
+Clear the Shelters 2018,event day,11,441,41.0431
+Clear the Shelters 2018,event day,12,441,41.9501
+Clear the Shelters 2018,event day,13,441,43.9909
+Clear the Shelters 2018,event day,14,441,45.5782
+Clear the Shelters 2018,event day,15,441,46.7120
+Clear the Shelters 2018,event day,16,441,48.5261
+Clear the Shelters 2018,event day,17,441,49.6599
+Clear the Shelters 2018,event day,18,441,50.5669
+Clear the Shelters 2018,event day,19,441,50.5669
+Clear the Shelters 2018,event day,20,441,51.4739
+Clear the Shelters 2018,event day,21,441,53.2880
+Clear the Shelters 2018,event day,22,441,53.5147
+Clear the Shelters 2018,event day,23,441,53.7415
+Clear the Shelters 2018,event day,24,441,53.9683
+Clear the Shelters 2018,event day,25,441,54.1950
+Clear the Shelters 2018,event day,26,441,55.1020
+Clear the Shelters 2018,event day,27,441,55.3288
+Clear the Shelters 2018,event day,28,441,56.4626
+Clear the Shelters 2018,event day,29,441,56.9161
+Clear the Shelters 2018,event day,30,441,56.9161
+Clear the Shelters 2018,normal day,0,441,5.2154
+Clear the Shelters 2018,normal day,1,441,7.2562
+Clear the Shelters 2018,normal day,2,441,8.3900
+Clear the Shelters 2018,normal day,3,441,11.5646
+Clear the Shelters 2018,normal day,4,441,14.0590
+Clear the Shelters 2018,normal day,5,441,14.7392
+Clear the Shelters 2018,normal day,6,441,17.0068
+Clear the Shelters 2018,normal day,7,441,20.8617
+Clear the Shelters 2018,normal day,8,441,22.9025
+Clear the Shelters 2018,normal day,9,441,23.8095
+Clear the Shelters 2018,normal day,10,441,25.6236
+Clear the Shelters 2018,normal day,11,441,26.5306
+Clear the Shelters 2018,normal day,12,441,26.9841
+Clear the Shelters 2018,normal day,13,441,28.5714
+Clear the Shelters 2018,normal day,14,441,31.5193
+Clear the Shelters 2018,normal day,15,441,32.1995
+Clear the Shelters 2018,normal day,16,441,33.1066
+Clear the Shelters 2018,normal day,17,441,34.6939
+Clear the Shelters 2018,normal day,18,441,36.2812
+Clear the Shelters 2018,normal day,19,441,36.7347
+Clear the Shelters 2018,normal day,20,441,37.6417
+Clear the Shelters 2018,normal day,21,441,39.4558
+Clear the Shelters 2018,normal day,22,441,40.1361
+Clear the Shelters 2018,normal day,23,441,40.3628
+Clear the Shelters 2018,normal day,24,441,41.4966
+Clear the Shelters 2018,normal day,25,441,41.9501
+Clear the Shelters 2018,normal day,26,441,42.8571
+Clear the Shelters 2018,normal day,27,441,43.9909
+Clear the Shelters 2018,normal day,28,441,46.0317
+Clear the Shelters 2018,normal day,29,441,47.1655
+Clear the Shelters 2018,normal day,30,441,48.0726
+Space emergency weekend,event day,0,636,2.0440
+Space emergency weekend,event day,1,636,4.8742
+Space emergency weekend,event day,2,636,10.5346
+Space emergency weekend,event day,3,636,13.3648
+Space emergency weekend,event day,4,636,14.7799
+Space emergency weekend,event day,5,636,18.5535
+Space emergency weekend,event day,6,636,20.2830
+Space emergency weekend,event day,7,636,21.8553
+Space emergency weekend,event day,8,636,22.7987
+Space emergency weekend,event day,9,636,23.7421
+Space emergency weekend,event day,10,636,24.5283
+Space emergency weekend,event day,11,636,25.1572
+Space emergency weekend,event day,12,636,26.7296
+Space emergency weekend,event day,13,636,27.3585
+Space emergency weekend,event day,14,636,28.4591
+Space emergency weekend,event day,15,636,31.9182
+Space emergency weekend,event day,16,636,32.3899
+Space emergency weekend,event day,17,636,32.8616
+Space emergency weekend,event day,18,636,33.8050
+Space emergency weekend,event day,19,636,34.5912
+Space emergency weekend,event day,20,636,35.5346
+Space emergency weekend,event day,21,636,36.4780
+Space emergency weekend,event day,22,636,39.1509
+Space emergency weekend,event day,23,636,41.3522
+Space emergency weekend,event day,24,636,41.8239
+Space emergency weekend,event day,25,636,42.4528
+Space emergency weekend,event day,26,636,42.7673
+Space emergency weekend,event day,27,636,44.1824
+Space emergency weekend,event day,28,636,44.6541
+Space emergency weekend,event day,29,636,45.5975
+Space emergency weekend,event day,30,636,46.5409
+Space emergency weekend,normal day,0,636,2.3585
+Space emergency weekend,normal day,1,636,6.1321
+Space emergency weekend,normal day,2,636,8.3333
+Space emergency weekend,normal day,3,636,11.3208
+Space emergency weekend,normal day,4,636,14.6226
+Space emergency weekend,normal day,5,636,16.1950
+Space emergency weekend,normal day,6,636,18.2390
+Space emergency weekend,normal day,7,636,19.6541
+Space emergency weekend,normal day,8,636,21.8553
+Space emergency weekend,normal day,9,636,24.2138
+Space emergency weekend,normal day,10,636,25.4717
+Space emergency weekend,normal day,11,636,27.9874
+Space emergency weekend,normal day,12,636,28.4591
+Space emergency weekend,normal day,13,636,30.5031
+Space emergency weekend,normal day,14,636,32.3899
+Space emergency weekend,normal day,15,636,33.6478
+Space emergency weekend,normal day,16,636,34.9057
+Space emergency weekend,normal day,17,636,35.2201
+Space emergency weekend,normal day,18,636,37.2642
+Space emergency weekend,normal day,19,636,37.5786
+Space emergency weekend,normal day,20,636,39.9371
+Space emergency weekend,normal day,21,636,41.0377
+Space emergency weekend,normal day,22,636,42.7673
+Space emergency weekend,normal day,23,636,43.8679
+Space emergency weekend,normal day,24,636,44.6541
+Space emergency weekend,normal day,25,636,45.4403
+Space emergency weekend,normal day,26,636,45.9119
+Space emergency weekend,normal day,27,636,47.4843
+Space emergency weekend,normal day,28,636,48.8994
+Space emergency weekend,normal day,29,636,49.8428
+Space emergency weekend,normal day,30,636,50.7862
+National Adopt a Shelter Pet Day 2022,event day,0,158,3.7975
+National Adopt a Shelter Pet Day 2022,event day,1,158,3.7975
+National Adopt a Shelter Pet Day 2022,event day,2,158,11.3924
+National Adopt a Shelter Pet Day 2022,event day,3,158,15.8228
+National Adopt a Shelter Pet Day 2022,event day,4,158,17.7215
+National Adopt a Shelter Pet Day 2022,event day,5,158,19.6203
+National Adopt a Shelter Pet Day 2022,event day,6,158,20.2532
+National Adopt a Shelter Pet Day 2022,event day,7,158,24.0506
+National Adopt a Shelter Pet Day 2022,event day,8,158,24.0506
+National Adopt a Shelter Pet Day 2022,event day,9,158,24.6835
+National Adopt a Shelter Pet Day 2022,event day,10,158,29.1139
+National Adopt a Shelter Pet Day 2022,event day,11,158,29.7468
+National Adopt a Shelter Pet Day 2022,event day,12,158,30.3797
+National Adopt a Shelter Pet Day 2022,event day,13,158,31.6456
+National Adopt a Shelter Pet Day 2022,event day,14,158,32.9114
+National Adopt a Shelter Pet Day 2022,event day,15,158,33.5443
+National Adopt a Shelter Pet Day 2022,event day,16,158,34.1772
+National Adopt a Shelter Pet Day 2022,event day,17,158,36.7089
+National Adopt a Shelter Pet Day 2022,event day,18,158,37.9747
+National Adopt a Shelter Pet Day 2022,event day,19,158,37.9747
+National Adopt a Shelter Pet Day 2022,event day,20,158,37.9747
+National Adopt a Shelter Pet Day 2022,event day,21,158,40.5063
+National Adopt a Shelter Pet Day 2022,event day,22,158,40.5063
+National Adopt a Shelter Pet Day 2022,event day,23,158,43.0380
+National Adopt a Shelter Pet Day 2022,event day,24,158,43.0380
+National Adopt a Shelter Pet Day 2022,event day,25,158,43.0380
+National Adopt a Shelter Pet Day 2022,event day,26,158,44.9367
+National Adopt a Shelter Pet Day 2022,event day,27,158,45.5696
+National Adopt a Shelter Pet Day 2022,event day,28,158,46.8354
+National Adopt a Shelter Pet Day 2022,event day,29,158,46.8354
+National Adopt a Shelter Pet Day 2022,event day,30,158,46.8354
+National Adopt a Shelter Pet Day 2022,normal day,0,158,10.1266
+National Adopt a Shelter Pet Day 2022,normal day,1,158,10.7595
+National Adopt a Shelter Pet Day 2022,normal day,2,158,18.9873
+National Adopt a Shelter Pet Day 2022,normal day,3,158,25.3165
+National Adopt a Shelter Pet Day 2022,normal day,4,158,26.5823
+National Adopt a Shelter Pet Day 2022,normal day,5,158,28.4810
+National Adopt a Shelter Pet Day 2022,normal day,6,158,29.7468
+National Adopt a Shelter Pet Day 2022,normal day,7,158,36.0759
+National Adopt a Shelter Pet Day 2022,normal day,8,158,36.0759
+National Adopt a Shelter Pet Day 2022,normal day,9,158,37.9747
+National Adopt a Shelter Pet Day 2022,normal day,10,158,39.2405
+National Adopt a Shelter Pet Day 2022,normal day,11,158,39.8734
+National Adopt a Shelter Pet Day 2022,normal day,12,158,40.5063
+National Adopt a Shelter Pet Day 2022,normal day,13,158,40.5063
+National Adopt a Shelter Pet Day 2022,normal day,14,158,41.1392
+National Adopt a Shelter Pet Day 2022,normal day,15,158,41.1392
+National Adopt a Shelter Pet Day 2022,normal day,16,158,41.7722
+National Adopt a Shelter Pet Day 2022,normal day,17,158,42.4051
+National Adopt a Shelter Pet Day 2022,normal day,18,158,42.4051
+National Adopt a Shelter Pet Day 2022,normal day,19,158,43.6709
+National Adopt a Shelter Pet Day 2022,normal day,20,158,43.6709
+National Adopt a Shelter Pet Day 2022,normal day,21,158,45.5696
+National Adopt a Shelter Pet Day 2022,normal day,22,158,45.5696
+National Adopt a Shelter Pet Day 2022,normal day,23,158,46.2025
+National Adopt a Shelter Pet Day 2022,normal day,24,158,46.8354
+National Adopt a Shelter Pet Day 2022,normal day,25,158,49.3671
+National Adopt a Shelter Pet Day 2022,normal day,26,158,50.0000
+National Adopt a Shelter Pet Day 2022,normal day,27,158,50.6329
+National Adopt a Shelter Pet Day 2022,normal day,28,158,52.5316
+National Adopt a Shelter Pet Day 2022,normal day,29,158,52.5316
+National Adopt a Shelter Pet Day 2022,normal day,30,158,52.5316
+Clear the Shelters 2022,event day,0,366,12.5683
+Clear the Shelters 2022,event day,1,366,12.5683
+Clear the Shelters 2022,event day,2,366,16.1202
+Clear the Shelters 2022,event day,3,366,22.1311
+Clear the Shelters 2022,event day,4,366,27.3224
+Clear the Shelters 2022,event day,5,366,30.0546
+Clear the Shelters 2022,event day,6,366,32.5137
+Clear the Shelters 2022,event day,7,366,34.1530
+Clear the Shelters 2022,event day,8,366,34.1530
+Clear the Shelters 2022,event day,9,366,34.1530
+Clear the Shelters 2022,event day,10,366,36.6120
+Clear the Shelters 2022,event day,11,366,39.3443
+Clear the Shelters 2022,event day,12,366,42.0765
+Clear the Shelters 2022,event day,13,366,42.6230
+Clear the Shelters 2022,event day,14,366,43.9891
+Clear the Shelters 2022,event day,15,366,44.2623
+Clear the Shelters 2022,event day,16,366,45.3552
+Clear the Shelters 2022,event day,17,366,46.9945
+Clear the Shelters 2022,event day,18,366,47.8142
+Clear the Shelters 2022,event day,19,366,49.7268
+Clear the Shelters 2022,event day,20,366,51.0929
+Clear the Shelters 2022,event day,21,366,52.1858
+Clear the Shelters 2022,event day,22,366,52.1858
+Clear the Shelters 2022,event day,23,366,54.3716
+Clear the Shelters 2022,event day,24,366,56.0109
+Clear the Shelters 2022,event day,25,366,58.1967
+Clear the Shelters 2022,event day,26,366,59.0164
+Clear the Shelters 2022,event day,27,366,59.5628
+Clear the Shelters 2022,event day,28,366,60.1093
+Clear the Shelters 2022,event day,29,366,61.7486
+Clear the Shelters 2022,event day,30,366,64.4809
+Clear the Shelters 2022,normal day,0,366,5.4645
+Clear the Shelters 2022,normal day,1,366,6.8306
+Clear the Shelters 2022,normal day,2,366,10.6557
+Clear the Shelters 2022,normal day,3,366,16.1202
+Clear the Shelters 2022,normal day,4,366,18.3060
+Clear the Shelters 2022,normal day,5,366,21.8579
+Clear the Shelters 2022,normal day,6,366,23.2240
+Clear the Shelters 2022,normal day,7,366,26.5027
+Clear the Shelters 2022,normal day,8,366,27.5956
+Clear the Shelters 2022,normal day,9,366,28.9617
+Clear the Shelters 2022,normal day,10,366,29.5082
+Clear the Shelters 2022,normal day,11,366,29.7814
+Clear the Shelters 2022,normal day,12,366,31.4208
+Clear the Shelters 2022,normal day,13,366,32.2404
+Clear the Shelters 2022,normal day,14,366,34.1530
+Clear the Shelters 2022,normal day,15,366,34.9727
+Clear the Shelters 2022,normal day,16,366,35.5191
+Clear the Shelters 2022,normal day,17,366,36.3388
+Clear the Shelters 2022,normal day,18,366,37.7049
+Clear the Shelters 2022,normal day,19,366,39.3443
+Clear the Shelters 2022,normal day,20,366,40.1639
+Clear the Shelters 2022,normal day,21,366,41.8033
+Clear the Shelters 2022,normal day,22,366,42.3497
+Clear the Shelters 2022,normal day,23,366,43.7158
+Clear the Shelters 2022,normal day,24,366,45.0820
+Clear the Shelters 2022,normal day,25,366,46.4481
+Clear the Shelters 2022,normal day,26,366,47.8142
+Clear the Shelters 2022,normal day,27,366,48.3607
+Clear the Shelters 2022,normal day,28,366,49.4536
+Clear the Shelters 2022,normal day,29,366,49.7268
+Clear the Shelters 2022,normal day,30,366,51.0929
+April Pooches Day 2023,event day,0,150,4.6667
+April Pooches Day 2023,event day,1,150,9.3333
+April Pooches Day 2023,event day,2,150,15.3333
+April Pooches Day 2023,event day,3,150,20.0000
+April Pooches Day 2023,event day,4,150,22.0000
+April Pooches Day 2023,event day,5,150,22.0000
+April Pooches Day 2023,event day,6,150,25.3333
+April Pooches Day 2023,event day,7,150,25.3333
+April Pooches Day 2023,event day,8,150,26.0000
+April Pooches Day 2023,event day,9,150,28.0000
+April Pooches Day 2023,event day,10,150,29.3333
+April Pooches Day 2023,event day,11,150,31.3333
+April Pooches Day 2023,event day,12,150,31.3333
+April Pooches Day 2023,event day,13,150,33.3333
+April Pooches Day 2023,event day,14,150,36.0000
+April Pooches Day 2023,event day,15,150,36.6667
+April Pooches Day 2023,event day,16,150,40.6667
+April Pooches Day 2023,event day,17,150,41.3333
+April Pooches Day 2023,event day,18,150,41.3333
+April Pooches Day 2023,event day,19,150,42.0000
+April Pooches Day 2023,event day,20,150,42.6667
+April Pooches Day 2023,event day,21,150,44.0000
+April Pooches Day 2023,event day,22,150,44.6667
+April Pooches Day 2023,event day,23,150,45.3333
+April Pooches Day 2023,event day,24,150,46.0000
+April Pooches Day 2023,event day,25,150,46.6667
+April Pooches Day 2023,event day,26,150,47.3333
+April Pooches Day 2023,event day,27,150,47.3333
+April Pooches Day 2023,event day,28,150,47.3333
+April Pooches Day 2023,event day,29,150,48.0000
+April Pooches Day 2023,event day,30,150,49.3333
+April Pooches Day 2023,normal day,0,150,2.0000
+April Pooches Day 2023,normal day,1,150,2.0000
+April Pooches Day 2023,normal day,2,150,10.0000
+April Pooches Day 2023,normal day,3,150,15.3333
+April Pooches Day 2023,normal day,4,150,16.0000
+April Pooches Day 2023,normal day,5,150,16.0000
+April Pooches Day 2023,normal day,6,150,17.3333
+April Pooches Day 2023,normal day,7,150,20.0000
+April Pooches Day 2023,normal day,8,150,22.0000
+April Pooches Day 2023,normal day,9,150,26.0000
+April Pooches Day 2023,normal day,10,150,28.0000
+April Pooches Day 2023,normal day,11,150,29.3333
+April Pooches Day 2023,normal day,12,150,31.3333
+April Pooches Day 2023,normal day,13,150,32.6667
+April Pooches Day 2023,normal day,14,150,35.3333
+April Pooches Day 2023,normal day,15,150,36.0000
+April Pooches Day 2023,normal day,16,150,38.6667
+April Pooches Day 2023,normal day,17,150,40.0000
+April Pooches Day 2023,normal day,18,150,40.0000
+April Pooches Day 2023,normal day,19,150,40.6667
+April Pooches Day 2023,normal day,20,150,40.6667
+April Pooches Day 2023,normal day,21,150,41.3333
+April Pooches Day 2023,normal day,22,150,42.0000
+April Pooches Day 2023,normal day,23,150,43.3333
+April Pooches Day 2023,normal day,24,150,44.6667
+April Pooches Day 2023,normal day,25,150,44.6667
+April Pooches Day 2023,normal day,26,150,45.3333
+April Pooches Day 2023,normal day,27,150,46.0000
+April Pooches Day 2023,normal day,28,150,46.6667
+April Pooches Day 2023,normal day,29,150,48.6667
+April Pooches Day 2023,normal day,30,150,50.0000
