@@ -1,0 +1,5 @@
+sort_order,time_waiting,cats
+1,0 to 7 days,43
+2,8 to 30 days,77
+3,31 to 60 days,56
+4,Over 60 days,107

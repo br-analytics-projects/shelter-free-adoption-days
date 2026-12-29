@@ -1,0 +1,35 @@
+name: Refresh live shelter data
+
+on:
+  schedule:
+    - cron: "17 12 * * *"   # every day, 6:17 or 7:17 am in Austin
+  workflow_dispatch:
+  push:
+    paths:
+      - "src/fetch_live.py"
+      - "src/build_live.py"
+      - "sql/02_live.sql"
+      - ".github/workflows/refresh-live.yml"
+
+permissions:
+  contents: write           # lets the job save the tables
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install duckdb pandas
+      - run: python src/fetch_live.py live_raw
+      - run: python src/build_live.py live_raw
+      - name: Save the tables
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live
+          git diff --cached --quiet || git commit -m "Refresh live shelter data"
+          git pull --rebase --quiet
+          git push

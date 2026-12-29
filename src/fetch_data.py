@@ -45,17 +45,14 @@ def get_json(url, tries=4):
             time.sleep(5 * 2**attempt)
 
 
-def fetch(dataset_id, columns, get=get_json):
-    """Download every cat and dog row, one page at a time."""
+def fetch(dataset_id, columns, get=get_json, where="animal_type in('Cat','Dog')"):
+    """Download every matching row, one page at a time. The default keeps cats and dogs only."""
     rows = []
     while True:
-        query = urllib.parse.urlencode({
-            "$select": ",".join(columns),
-            "$where": "animal_type in('Cat','Dog')",
-            "$order": ":id",
-            "$limit": PAGE,
-            "$offset": len(rows),
-        })
+        parameters = {"$select": ",".join(columns), "$order": ":id", "$limit": PAGE, "$offset": len(rows)}
+        if where:
+            parameters["$where"] = where
+        query = urllib.parse.urlencode(parameters)
         page = get(f"{SITE}/{dataset_id}.json?{query}")
         rows.extend(page)
         if len(page) < PAGE:
