@@ -85,3 +85,13 @@ def test_live_tables(tmp_path):
     assert live.cats_in_care == 2               # cat 1 came back, cat 2 never left, the dog is ignored
     assert live.adopted_last_30_days == 1
     assert live.waiting_over_60_days == 0
+
+
+def test_daily_ranges_match_the_published_results():
+    daily = pd.read_csv(ROOT / "results" / "daily_ranges.csv")
+    published = pd.read_csv(ROOT / "results" / "combined.csv")
+    published = published[published.rule == "corrected"].set_index("measure")
+    everything = daily[daily.event == daily.event.iloc[0]].set_index("day")
+    for measure, day in (("day_7", 7), ("day_30", 30)):
+        for ours, theirs in (("gap", "gap"), ("ordinary_low", "placebo_low"), ("ordinary_high", "placebo_high")):
+            assert everything[ours][day] == pytest.approx(published[theirs][measure], abs=0.001)

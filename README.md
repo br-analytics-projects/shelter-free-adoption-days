@@ -53,6 +53,7 @@ nothing happened. A difference inside that range could be chance. The difference
 | [`src/build_stays.py`](src/build_stays.py) | Runs that SQL and stops if it does not reproduce the published numbers |
 | [`src/matching.py`](src/matching.py) | Pairs each event cat with a similar cat on a normal day |
 | [`src/results.py`](src/results.py) | Event results, ordinary-day test and repeat tests |
+| [`src/daily_ranges.py`](src/daily_ranges.py) | Results for every day from 0 to 30, used by the chart on [berniceramirez.com](https://berniceramirez.com) |
 | [`sql/02_live.sql`](sql/02_live.sql), [`src/build_live.py`](src/build_live.py) | Daily tables on the shelter today |
 | [`results/`](results), [`data/live/`](data/live) | The tables the dashboard reads |
 | [`docs/dashboard.md`](docs/dashboard.md) | How the Tableau dashboard is put together |
@@ -64,6 +65,7 @@ To run it:
 pip install -r requirements.txt
 python src/build_stays.py
 python src/results.py
+python src/daily_ranges.py
 python src/charts.py
 ```
 
