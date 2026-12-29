@@ -112,3 +112,30 @@ events was above zero. The question is open.
   the fee alone.
 - There may be free days that were never found. That would also make the effect look smaller.
 - One shelter, so the result may not apply elsewhere.
+
+## Changes and details added December 29, 2026, before any results were run
+
+**Changed rule.** The balance check covers age and days waiting. It no longer covers how full the shelter
+was. Events happened when the shelter was crowded (740 cats on July 1, 2017, against 262 to 469 on its
+comparison days). Everyone in the event group shares one shelter count, so pairing different cats cannot
+close that gap. It is reported for every event instead, and checked two ways:
+
+1. Repeat using only comparison days whose cat count is within 30% of the event's. Six of nine events have
+   such days. KittyPalooza 2017, National Adopt a Shelter Pet Day 2022 and Clear the Shelters 2022 do not.
+2. In the placebo days, check whether being more crowded than the comparison days goes with a higher or
+   lower 30-day difference. If it does, the combined result is also shown after allowing for it.
+
+**Details that were not spelled out.**
+
+- Adopted by the end of the event: adopted on or before its last day. A normal day gets the same number of days.
+- Adopted within 7 or 30 days: adoption date is no more than 7 or 30 days after the start date.
+- Only the outcome "Adoption" counts. A cat transferred, returned to its owner or still waiting was not adopted.
+- Returned within 90 days: among matched cats adopted within 30 days, those with a new intake within 90 days
+  of adoption.
+- Pairing keeps the total gap in days waiting as small as possible, with age as the tie breaker.
+- Looser matching: same age group and waiting group, without requiring the same way of arriving.
+- Placebo days: every day from March 12, 2014 to April 30, 2023 on the same weekday as the event, at least 30
+  days from any waiver or spike, with at least 6 comparison days. Earlier days are left out because cats taken
+  in before October 2013 are missing from the data.
+- Combined placebo: draw one placebo day per event, weight them the same way as the real events, repeat 10,000
+  times. The real result counts as an effect if it falls outside the middle 95% of those draws.
